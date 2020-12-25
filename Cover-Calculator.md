@@ -4,7 +4,7 @@ Four Corner vision is based on DMG pg.251, but will only consider walls. The mai
 
 Since most enemies players will be facing will be small or medium creatures, this often means that a player will be unable to actually target the enemy token. Furthermore, when a player is very close to a wall, an enemy that is only half visible to the player often has no cover due to this center viewpoint/corner visibility discrepancy. Todo: provide example image.
 
-For the above reasons I recommend the following setting based on how you use foundry's line of sight (token vision).
+For the above reasons I recommend the following setting based on how you use foundry's line of sight (token vision):
 
-Center Point (Foundry Vision): For games that utilize walls, lighting, and token vision.
-Four Corner Vision: For games where token vision is turned off, but cover and line of sight are still important game mechanics.
+* Center Point (Foundry Vision): For games that utilize walls, lighting, and token vision.* 
+* Four Corner Vision: For games where token vision is turned off, but cover and line of sight are still important game mechanics.
