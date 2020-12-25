@@ -1,4 +1,4 @@
-Center Point Vision vs Four Corner Vision
+# Center Point Vision vs Four Corner Vision
 
 Four Corner vision is based on DMG pg.251, but will only consider walls. The main downside of this method is that players will have a difficult time targeting enemy tokens with only 1 corner visible (three-quarters cover) as foundry renders tokens only if you can see the center of an occupied grid square.
 
